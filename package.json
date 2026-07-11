@@ -1,0 +1,13 @@
+{
+  "name": "selleros-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:types": "pnpm --filter @selleros/shared-types build",
+    "build:extension": "pnpm --filter @selleros/extension build",
+    "start:backend": "pnpm --filter @selleros/backend start:dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
